@@ -1,0 +1,6 @@
+db.host=localhost
+db.port=3306
+db.name=hospital_db
+db.user=root
+db.password=TU_PASSWORD_AQUI
+db.useSSL=false
